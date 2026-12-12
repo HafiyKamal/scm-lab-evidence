@@ -1,0 +1,3 @@
+# Code Review vs. Formal Configuration Audit
+
+A peer code review on a pull request—such as reviewing the pull request for `session2/traceability-note.md`—checks a specific proposed change during ongoing work to spot errors, improve clarity, and confirm it matches the issue. A formal configuration audit under NASA SWE-084 is a planned, independent verification around a baseline or release. Specifically, a Functional Configuration Audit verifies that the product satisfies its functional requirements, while a Physical Configuration Audit verifies that the built product matches its configuration records.
